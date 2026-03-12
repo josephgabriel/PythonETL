@@ -2,7 +2,7 @@
 
 O pipeline ETL contido no arquivo **etl.py** executa três etapas principais:
 
-### **✔ Extract (Extração)**
+### **Extract (Extração)**
 Lê um arquivo CSV contendo dados de vendas:
 
 - id  
@@ -11,20 +11,18 @@ Lê um arquivo CSV contendo dados de vendas:
 - preço  
 - data_venda  
 
-### **✔ Transform (Transformação)**
+### **Transform (Transformação)**
 São aplicadas:
 - Limpeza das colunas  
 - Conversão de tipos  
 - Criação da coluna `faturamento` (`quantidade * preço`)  
 - Ajustes de data  
 
-### **✔ Load (Carga)**
+### **Load (Carga)**
 Os dados transformados são carregados em um banco SQLite (**vendas.db**)  
 e ficam prontos para consultas via API.
 
----
-
-# 🌐 API de Vendas (FastAPI)
+# API de Vendas (FastAPI)
 
 A API permite consultar os dados já transformados.
 
